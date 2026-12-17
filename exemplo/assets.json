@@ -1,0 +1,20 @@
+{
+  "assets": [
+    {
+      "name": "Press P-01",
+      "mtbfHours": 720,
+      "mttrHours": 6,
+      "failures": 3,
+      "operatingHours": 2100,
+      "targetAvailabilityPct": 99
+    },
+    {
+      "name": "Oven O-03",
+      "mtbfHours": 300,
+      "mttrHours": 9,
+      "failures": 5,
+      "operatingHours": 1500,
+      "targetAvailabilityPct": 98.5
+    }
+  ]
+}
